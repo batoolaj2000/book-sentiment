@@ -1,0 +1,5 @@
+keras==3.12.4
+numpy==1.26.4
+protobuf==4.25.9
+streamlit==1.60.0
+tensorflow==2.16.2
